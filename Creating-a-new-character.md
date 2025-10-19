@@ -1,5 +1,6 @@
 # Getting started
-In Assets/Characters, copy the _Template character folder
+1. In Assets/Characters, copy the _Template character folder
+1. Rename the new folder (NAME) where NAME is the name of the character
 
 
 # Create a new character sprite sheet
